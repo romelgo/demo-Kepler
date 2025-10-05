@@ -1,0 +1,47 @@
+{
+  "features": [
+    "koi_score",
+    "koi_fpflag_nt",
+    "koi_fpflag_ss",
+    "koi_fpflag_co",
+    "koi_fpflag_ec",
+    "koi_period",
+    "koi_time0bk",
+    "koi_impact",
+    "koi_duration",
+    "koi_depth",
+    "koi_prad",
+    "koi_teq",
+    "koi_insol",
+    "koi_model_snr",
+    "koi_steff",
+    "koi_slogg",
+    "koi_srad",
+    "ra",
+    "dec",
+    "koi_kepmag"
+  ],
+  "target": "koi_disposition",
+  "positive_label": 1,
+  "negative_label": 0,
+  "threshold": 0.45913612842559814,
+  "scale_pos_weight": 1.761948111060537,
+  "train_shape": [
+    6068,
+    20
+  ],
+  "val_shape": [
+    1517,
+    20
+  ],
+  "metrics": {
+    "roc_auc": 0.9998927426274669,
+    "pr_auc": 0.9998002854874126
+  },
+  "tree_method": "gpu_hist",
+  "best_iteration": 14,
+  "imputer_path": "/content/models/xgb_koi_imputer.joblib",
+  "booster_path": "/content/models/xgb_koi.json",
+  "feature_importances_csv": "/content/models/xgb_koi_feature_importances.csv",
+  "xgboost_version": "3.0.5"
+}
